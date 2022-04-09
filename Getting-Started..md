@@ -1,4 +1,6 @@
-# Here I will go over some of the basic idea of the pack.
+# BASIC PACK IDEA
+
+Large setups, of specifically my own personal favorite mods, interacting in ways that I like, in an 'Expert' like modpack. Among everything else, unification across all materials is most important. If you do come across any 'Mis-Unification' (having more than one copper ingot) please report it as that is just awful.
 
 
 ## PROGRESSION
