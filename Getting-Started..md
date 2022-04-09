@@ -30,6 +30,8 @@ Recipes are for the most part, expensive. The only form of resource generation y
 
 Some items are used heavily throughout the pack as crafting ingredients, mass automation of certain things will be a good idea. Looking at you Silicon...
 
+Keep in mind that most items with tedious recipes that are used frequently often have cheaper, easier recipes with later mods unlocked.
+
 
 ## SIZE
 
