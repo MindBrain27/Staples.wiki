@@ -1,9 +1,36 @@
-Here I will go over some of the basic idea of the pack.
+# Here I will go over some of the basic idea of the pack.
 
-# SEQUENCED ASSEMBLY
+
+## PROGRESSION
+
+Tech and magic mods do intertwine a bit throughout progression, but for the most part they stay in their own branches.
+Osmium Ore and Draconium Ore do not spawn in world. They are crafted using strange, but believable, and expensive means.
+
+Tech - Create, Immersive Engineering/Petroleum, PneumaticCraft, Mekanism, Draconic Evolution.
+Magic - Astral Sorcery, Nature's Aura, Botania (yes), Blood Magic.
+
+
+## SEQUENCED ASSEMBLY
 
 Many items are only crafted through Create's Sequenced Assembly method.
 
 Mostly these items are upgrade bases from most mods, among many other things.
 
 Pay attention to the different patterns of machines required as certain items reuse the same patterns, just with different input items.
+
+
+## ASTRAL SORCERY
+
+While almost all of the tech mods and magic mods work together to progress, keep in mind that Astral Sorcery is in no way gated and is very rewarding to get into early on. It is required to progress, but not gated.
+
+
+## AUTOMATION
+
+Recipes are for the most part, expensive. The only form of resource generation you will find is the beyond expensive Digital Miner from Mekanism, or the Excavator setup from Immersive Engineering. I would advise setting one, or a few up whenever possible.
+
+Some items are used heavily throughout the pack as crafting ingredients, mass automation of certain things will be a good idea. Looking at you Silicon...
+
+
+## SIZE
+
+As you may see, basically every mod required through progression has quite large multi block setups. Prepare a lot of space, teleporters are available, but not until Mekanism. PneumaticCraft also unlocks the ability to create pocket dimensions.
