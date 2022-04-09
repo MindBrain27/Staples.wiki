@@ -19,6 +19,11 @@ Mostly these items are upgrade bases from most mods, among many other things.
 Pay attention to the different patterns of machines required as certain items reuse the same patterns, just with different input items.
 
 
+## MECHANICAL CRAFTING
+
+Many items are only crafted through Create's Mechanical Crafting method. You are going to want one of these nearby operating at pretty good speeds.
+
+
 ## ASTRAL SORCERY
 
 While almost all of the tech mods and magic mods work together to progress, keep in mind that Astral Sorcery is in no way gated and is very rewarding to get into early on. It is required to progress, but not gated.
