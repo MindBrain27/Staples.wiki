@@ -2,6 +2,8 @@
 
 Large setups, of specifically my own personal favorite mods, interacting in ways that I like, in an 'Expert' like modpack. Among everything else, unification across all materials is most important. If you do come across any 'Mis-Unification' (having more than one copper ingot) please report it as that is just awful.
 
+Quests are involved basically just to show progression steps. They will not be overly rewarding but sometimes may give a few resources back after crafting something, or just give some some random food.
+
 
 ## PROGRESSION
 
