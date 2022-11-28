@@ -25,7 +25,7 @@ Pay attention to the different patterns of machines required as certain items re
 
 ## MECHANICAL CRAFTING
 
-Many items are only crafted through Create's Mechanical Crafting method. You are going to want one of these nearby operating at pretty good speeds.
+Many items are only crafted through Create's Mechanical Crafting method. You are going to want (at least) one of these setups nearby operating at pretty good speeds.
 
 
 ## ASTRAL SORCERY
@@ -35,7 +35,7 @@ While almost all of the tech mods and magic mods work together to progress, keep
 
 ## AUTOMATION
 
-Recipes are for the most part, expensive. The only form of resource generation you will find is the beyond expensive Digital Miner from Mekanism, or the Excavator setup from Immersive Engineering. I would advise setting one, or a few up whenever possible.
+Recipes are for the most part, expensive. Through the means of Create's Crushers and Washers, Water Strainers, an Immersive Engineering Excavator, a Digital Miner, Laser Drills, and fabricating mob drops with Hostile Neural Networks, many resources are automatable but definitely not any time soon.
 
 Some items are used heavily throughout the pack as crafting ingredients, mass automation of certain things will be a good idea. Looking at you Silicon...
 
@@ -44,4 +44,4 @@ Keep in mind that most items with tedious recipes that are used frequently often
 
 ## SIZE
 
-As you may see, basically every mod required through progression has quite large multi block setups. Prepare a lot of space, teleporters are available, but not until Mekanism. PneumaticCraft also unlocks the ability to create pocket dimensions.
+As you may see, basically every mod required through progression has quite large multi block setups. Prepare a lot of space, teleporters are available, but they will not be cheap. PneumaticCraft also unlocks the ability to create pocket dimensions with Compact Machines.
