@@ -2,7 +2,7 @@
 
 Large setups, of specifically my own personal favorite mods, interacting in ways that I like, in an 'Expert' like modpack. Among everything else, unification across all materials is most important. If you do come across any 'Mis-Unification' (having more than one copper ingot) please report it as that is just awful.
 
-Quests are involved basically just to show progression steps. They will not be overly rewarding but sometimes may give a few resources back after crafting something, or just give some some random food.
+Quests are involved basically just to show progression steps. They will not be overly rewarding but sometimes may give a few resources back after crafting something, or just give some some random food, no Draconic Evolution Wireless Energy Crystals sorry.
 
 
 ## PROGRESSION
@@ -22,7 +22,7 @@ While almost all of the tech mods and magic mods work together to progress, keep
 
 ## AUTOMATION
 
-Recipes are for the most part, expensive. Through the means of Create's Crushers and Washers, Water Strainers, an Immersive Engineering Excavator, a Digital Miner, Laser Drills, and fabricating mob drops with Hostile Neural Networks, many resources are automatable but definitely not any time soon.
+Recipes are for the most part, expensive. Through the means of Create's Crushers and Washers, Water Strainers, Immersive Engineering Excavators, Digital Miners, Laser Drills, and fabricating mob drops with Hostile Neural Networks, many resources are automatable but some not as early as others.
 
 Some items are used heavily throughout the pack as crafting ingredients, mass automation of certain things will be a good idea. Looking at you Silicon...
 
