@@ -11,6 +11,7 @@ Tech and magic mods do intertwine a bit throughout progression, but for the most
 Osmium Ore and Draconium Ore do not spawn in world. They are crafted using strange, but believable, and expensive means.
 
 Tech - Create, Immersive Engineering/Petroleum, PneumaticCraft, Mekanism, Draconic Evolution.
+
 Magic - Astral Sorcery, Nature's Aura, Botania (yes), Blood Magic.
 
 
