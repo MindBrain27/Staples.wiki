@@ -1,1 +1,1 @@
-a
+Many items are only crafted through Create's Mechanical Crafting method. You are going to want (at least) one of these setups nearby operating at pretty good speeds.
