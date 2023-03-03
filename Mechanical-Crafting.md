@@ -1,1 +1,1 @@
-Many items are only crafted through Create's Mechanical Crafting method. You are going to want (at least) one of these setups nearby operating at pretty good speeds.
+Many items are only crafted through Create's Mechanical Crafting method. You are going to want (at least) one of these setups nearby operating at pretty good speeds. Most mid game machines are a 5x5 recipe while most late game machines are a 7x7 recipe.
